@@ -44,4 +44,5 @@
 ## 📜 Certifications
 * **정보처리기사**
 * **SQLD**
+* **ADsP**
 * **OPIc IH**
